@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DiscoveryAgent.Console/DiscoveryAgent.Console.csproj" />
+    <Project Path="src/DiscoveryAgent.Core.Tests/DiscoveryAgent.Core.Tests.csproj" />
+    <Project Path="src/DiscoveryAgent.Core/DiscoveryAgent.Core.csproj" />
+  </Folder>
+</Solution>
